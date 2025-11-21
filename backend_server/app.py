@@ -17,7 +17,7 @@ from groq import Groq
 MOCK_MODE = False
 
 # 🔴 PUT YOUR GROQ KEY HERE
-GROQ_API_KEY = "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"
+GROQ_API_KEY = ""
 
 try:
     client = Groq(api_key=GROQ_API_KEY)
