@@ -1,0 +1,14 @@
+flask
+flask-cors
+werkzeug
+opencv-python
+deepface
+easyocr
+sqlalchemy
+flask-sqlalchemy
+cryptography
+openai
+python-dotenv
+numpy==1.26.4
+tf-keras
+tensorflow
